@@ -1,0 +1,69 @@
+*{
+    font-family: system-ui;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgb(15, 0, 39);
+}
+
+.title{
+    display: flex;
+    color: whitesmoke;
+    font-size: large;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: rgb(26, 0, 68);
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 10px 15px whitesmoke;
+}
+
+.hasToPlay{
+    width: 50px;
+    height: 50px;
+    color: whitesmoke;
+    background: black;
+    font-size: 30px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 100px;
+}
+
+.game{
+    width: 40%;
+    height: 70vh;
+}
+
+.square{
+    display: flex;
+    background: rgb(26, 0, 68);
+    width: 32%;
+    aspect-ratio: 1 / 1;
+    margin: 0.5%;
+    float: left;
+    color: whitesmoke;
+    align-items: center;
+    justify-content: center;
+    font-size: 80%;
+    transition: background 0.2s ease;
+}
+
+.square:hover{
+    background: rgb(13, 0, 34);
+}
+
+#res{
+    color: white;
+    font-size: x-large;
+}
+
+@media (max-width : 500px){
+    .game{
+        width: 70%;
+    }
+}
