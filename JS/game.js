@@ -145,6 +145,7 @@ s7.addEventListener('click', ()=>{putvalue(s7)});
 s8.addEventListener('click', ()=>{putvalue(s8)});
 s9.addEventListener('click', ()=>{putvalue(s9)});
 newGameBtn.addEventListener('click', function newgame(){
+    res.innerText = '';
     newGameBtn.style.display = 'none';
     res.style.display = 'none';
     for(let i = 0; i < squares.length; i++){
