@@ -135,4 +135,5 @@ newGameBtn.addEventListener('click', function newgame(){
     s9.innerText = '';
     res.innerText = '';
     newGameBtn.style.display = 'none';
+    res.style.display = 'none';
 });
